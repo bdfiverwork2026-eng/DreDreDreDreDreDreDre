@@ -1,0 +1,10 @@
+node_modules/
+tests/shots/
+app/android/
+app/capacitor.config.json
+*.jks
+*-service-account*.json
+firebase-adminsdk*.json
+.firebase/
+firebase-debug.log
+firestore-debug.log
